@@ -1,5 +1,5 @@
 # European-FX-and-currency-risk-intelligence
-Databricks medallion architecture to build a data pipeline and dataset to track FX risk for a European company procuring from USA, Japan &amp; India
+Databricks medallion architecture to build a data pipeline and dataset to track FX, Commodity price & Freight cost risk for a European company procuring from USA, Japan &amp; India
 
 **The analysis will include** 
   - Currency fluctutations and volatility
