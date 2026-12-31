@@ -2,7 +2,6 @@
 Databricks medallion architecture to build a data pipeline and dataset to track FX, Commodity price & Freight cost risk for a Dutch company procuring from USA, Japan &amp; India
 
 **The analysis will include** 
-  - Currency fluctutations and volatility
-  - Effect of country interest rates on the FX rate along with interest rate spread
-  - Procured Commodity price changes(in currency of native country) vs actual cost incurred by company due to FX change
-  - Comparing budgeted vs actual incurred cost broken down by main contributors i.e FX, Commodity price, Freight cost, Procured volume & PPI
+- Procurement: How much is the company spending, and what drives its procurement costs?
+- Market exposure: How do exchange rates and commodity prices affect procurement costs?
+- Risk: Which currencies, suppliers and purchase orders expose the company to the greatest financial and operational risks?
